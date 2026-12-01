@@ -9,6 +9,17 @@
     <link>https://salazarysanchez.github.io</link>
     <description>Mejoremos el mundo y nuestras vidas un Hack a la vez.</description>
     <item>
+      <title>Relojes solares</title>
+      <link>https://salazarysanchez.github.io/entradas/2026-11-30-Relojes-Solares.html</link>
+      <description>
+&lt;p&gt;Hace días recordé junto con algunos integrantes del &lt;a href=&quot;https://linktr.ee/grupoastronomicogp&quot;&gt;Grupo Astronómico de Gómez Palacio&lt;/a&gt; todos los relojes solares en la &lt;a href=&quot;https://es.wikipedia.org/wiki/Comarca_Lagunera&quot;&gt;Comarca Lagunera&lt;/a&gt; y yo agregué la etiqueta correspondiente en &lt;a href=&quot;https://www.openstreetmap.org/&quot;&gt;OpenStreetMap&lt;/a&gt; de los mismos.&lt;/p&gt;
+
+</description>
+      <author>Osvaldo</author>
+      <pubDate>Mon, 30 Nov 2026 20:00:00 -0600</pubDate>
+      <dc:date>2026-11-30T20:00:00-06:00</dc:date>
+    </item>
+    <item>
       <title>Calaverita Mapera SotM Latam 2026</title>
       <link>https://salazarysanchez.github.io/entradas/2026-11-02-Calaverita-Mapera-SotMLatam2026.html</link>
       <description>
@@ -96,17 +107,6 @@
       <author>Osvaldo</author>
       <pubDate>Tue, 01 Sep 2026 08:00:00 -0600</pubDate>
       <dc:date>2026-09-01T08:00:00-06:00</dc:date>
-    </item>
-    <item>
-      <title>Bits Libres - Masas Libres</title>
-      <link>https://salazarysanchez.github.io/entradas/2026-08-01-Bits-Libres-Masas-Libres.html</link>
-      <description>
-&lt;p&gt;&lt;em&gt;Publicado en la sección &lt;a href=&quot;http://www.gulag.org.mx/sobre-la-seccion-bits-libres.html&quot;&gt;Bits Libres&lt;/a&gt; del periódico &lt;a href=&quot;http://periodicoentretodos.mx/version-impresa/&quot;&gt;Entretodos&lt;/a&gt;, en agosto del 2026&lt;/em&gt;&lt;/p&gt;
-
-</description>
-      <author>Osvaldo</author>
-      <pubDate>Sat, 01 Aug 2026 08:00:00 -0600</pubDate>
-      <dc:date>2026-08-01T08:00:00-06:00</dc:date>
     </item>
   </channel>
 </rss>
