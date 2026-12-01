@@ -27,7 +27,6 @@ Y qué bonito es, después de tanto escribirnos, poder decirnos: __¡qué alegr�
 
 
 <!--
--->
 <br />
 <center>
 <a href="https://www.salazarysanchez.com/entradas/2026-12-01-Bits-Libres-Ahora-que-estamos-frente-a-frente/Entretodos_Diciembre_2026.pdf">
@@ -35,5 +34,5 @@ Y qué bonito es, después de tanto escribirnos, poder decirnos: __¡qué alegr�
 </a>
 </center>
 <br />
-
+-->
 
