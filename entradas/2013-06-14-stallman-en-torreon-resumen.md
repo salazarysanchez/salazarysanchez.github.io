@@ -22,7 +22,7 @@ Año con año, en el [Grupo de Usuarios de GNU/Linux de La Laguna (GULAG)](http:
 Desde temprana hora empezaron a llegar estudiantes, maestros, empresarios y gente afín a la informática de la Comarca Lagunera y sus alrededores iniciando así el registro de los asistentes para comenzar a las 10:00 am con la primer conferencia.
 
 <center>
-<img class="img-responsive" style="width:40%;height:auto;margin-right:12px;" src="https://farm4.staticflickr.com/3706/9046782403_9341084480.jpg" alt="Maximino Luna" width="425" height="350">
+<img class="img-responsive" style="width:40%;height:auto;margin-right:12px;" src="https://static.fsf.org/nosvn/rms-photos/20130613-torreon-01-thumb.jpg" alt="Maximino Luna" width="425" height="350">
 </center>
 
 <br />
@@ -30,7 +30,7 @@ Desde temprana hora empezaron a llegar estudiantes, maestros, empresarios y gent
 __Maximino Luna__, quien es responsable de informática y telecomunicaciones de la Unidad Académica en Estudios del Desarrollo de la Universidad Autónoma de Zacatecas y Secretario Técnico de la Red Internacional de Migración y Desarrollo, fue el primer conferencista y nos compartió su experiencia con el software estadístico que esta creando, el cual trabajará con elementos básicos que se encuentran en la rama main de [Debian](http://www.debian.org/). En algunas escuelas, entre ellas la Escuela Normal de Torreón, se realizaran pruebas piloto de este software.
 
 <center>
-<img class="img-responsive" style="width:40%;height:auto;margin-right:12px;" src="https://farm8.staticflickr.com/7305/9046754733_a265f93a8b.jpg" alt="Max" width="425" height="350">
+<img class="img-responsive" style="width:40%;height:auto;margin-right:12px;" src="https://static.fsf.org/nosvn/rms-photos/20130613-torreon-05-thumb.jpg" alt="Max" width="425" height="350">
 </center>
 
 <br />
@@ -40,7 +40,7 @@ La segunda conferencia corrió por parte de __Max de Mendizábal__, quien es Fí
 "Moodle: software libre para un mejor futuro en la educación" fue el título de la conferencia de Max de Mendizábal en la cual nos hablo de como instalar y configurar moodle, también nos hablo de la experiencia que se tiene con el modelo de educación a distancia y de las oportunidades que ello representa, dejando abierta la invitación a toda aquella persona que guste estudiar por este medio en la CUAED.
 
 <center>
-<img class="img-responsive" style="width:40%;height:auto;margin-right:12px;" src="https://farm8.staticflickr.com/7323/9048964680_5425c52cc9.jpg" alt="RMS" width="425" height="350">
+<img class="img-responsive" style="width:40%;height:auto;margin-right:12px;" src="https://www.fsf.org/static/nosvn/rms-photos/20130613-torreon-18-thumb.jpg" alt="RMS" width="425" height="350">
 </center>
 
 <br />
@@ -59,7 +59,10 @@ Stallman respondió a las preguntas que se le realizaron, siendo una de las preg
 
 También atendió la petición de cantar la canción del Software Libre ("Free Software Song”), siendo ésta acompañada con las palmas por los asistentes.
 
-<iframe width="420" height="315" src="//www.youtube.com/embed/tX0qQjP5x7A" frameborder="0" allowfullscreen></iframe>
+<br />
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tX0qQjP5x7A?si=EaJ7qjH63becEVmL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</center>
 
 <br />
 
@@ -74,7 +77,7 @@ Como es tradicional en las conferencias de Richard Stallman se realizo una subas
 Stallman cerró con su caracterización de [Saint IGNUcius](https://es.wikipedia.org/wiki/San_Ignucio) siendo aplaudida por los asistentes después de escuchar el monólogo de la Iglesia de Emacs.
 
 <center>
-<img class="img-responsive" style="width:40%;height:auto;margin-right:12px;" src="https://farm4.staticflickr.com/3790/9046706929_b1999de473.jpg" alt="iGNUcius" width="425" height="350">
+<img class="img-responsive" style="width:40%;height:auto;margin-right:12px;" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/RMS_iGNUcius_techfest_iitb.JPG/960px-RMS_iGNUcius_techfest_iitb.JPG" alt="iGNUcius" width="425" height="350">
 </center>
 
 <br />
@@ -82,7 +85,7 @@ Stallman cerró con su caracterización de [Saint IGNUcius](https://es.wikipedia
 El [GULAG](http://www.gulag.org.mx/) agradece a todos por su asistencia y espera que lo aprendido en éste ciclo de conferencias sea útil y, se les invita a que asistan a las reuniones que se tienen cada segundo sábado de mes en la UAL. De igual manera, se les invita a unirse a la [lista de correos](http://listas.gulag.org.mx/) y estar pendientes de futuras actividades o para exponer alguna pregunta relacionada con el Software Libre.
 
 <center>
-<img class="img-responsive" style="width:70%;height:auto;margin-right:12px;" src="https://s3.amazonaws.com/ninjacode/images/GULAG-RMS13-00097-2.jpg" alt="gulag" width="425" height="350">
+<img class="img-responsive" style="width:70%;height:auto;margin-right:12px;" src="https://www.fsf.org/static/nosvn/rms-photos/20130613-torreon-thumb.jpg" alt="GULag" width="425" height="350">
 </center>
 
 <br />
