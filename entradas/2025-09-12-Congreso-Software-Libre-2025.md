@@ -31,7 +31,7 @@ __"Mujeres Hackers"__ es el tema principal, pero también tendremos temas en el 
 
 ### Taller de mapeo
 
-Yo estaré dando un taller de [Mapeo con OpenStreetMap](https://osmcal.org/event/4030/), mismo que buscará, además de enseñar los conceptos básicos de mapeo, el integrar a las personas asistentes al Mapatón Nacional de México 2025 cuya celebración está en curso.
+Yo estaré dando un taller de [Mapeo con OpenStreetMap](https://osmcal.org/event/4030/), mismo que buscará, además de enseñar los conceptos básicos de mapeo, el integrar a las personas asistentes al [Mapatón Nacional de México 2025](https://www.salazarysanchez.com/entradas/2025-08-19-Mapaton-Nacional-Mexico-2025.html) cuya celebración está en curso.
 
 Espero que todas las personas que conozcan y les interese el Software Libre nos puedan acompañar el __19 de septiembre__ desde las __9:00 horas__.
 
